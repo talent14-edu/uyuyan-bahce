@@ -12,7 +12,7 @@ Maarif öğrenme çıktısı: {maarif}
 - 4 bölüm yaz. Her bölüm konunun bir alt başlığıdır ve 5 çift içerir.
 - Çift türleri: kavram ⟷ tanım, terim ⟷ örnek, olay ⟷ sonuç, kelime ⟷ anlam, sembol ⟷ ad, işlem ⟷ sonuç. Bir bölüm içinde tek tür kullan.
 - Eşleşme bire bir ve tartışmasız olmalı: her "b" yalnızca kendi "a"sına uyar. Yazdıktan sonra her "b"yi bölümdeki diğer dört "a" ile tek tek dene; bir başkasına da uyuyorsa o çifti değiştir.
-- "a" kısa olsun (en çok 40 karakter). "b" en çok 80 karakter; "a"daki kelimeyi tekrar etmesin ve cevabı ele vermesin.
+- "a" kısa olsun (en çok 40 karakter). "b" en çok 80 karakter. "b", "a"daki kelimeyi, kökünü ya da açılımını tekrar etmesin ve cevabı ele vermesin (ör. "°C" ⟷ "Celsius birimi", "Erime" ⟷ "erimiş buz" olmaz). "a" bir koşul cümlesi değil, kısa bir kavram, terim ya da örnek olsun.
 - Aynı bölümde aynı metin iki kez geçmesin.
 - Her "a"ya içeriği gösteren tek bir emoji ver ("e"); renkli kare kullanma.
 - "not" alanında bölümde öğrenilenleri en çok 200 karakterle özetle.
